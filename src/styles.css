@@ -1,0 +1,23 @@
+.app{
+    text-align: center;
+    padding: 20px;
+    font-family: Arial;
+}
+.search-form input{
+    padding: 10px;
+    font-size: 16px;
+}
+.search-form button{
+    padding: 10px 15px;
+    margin-left: 10px;
+} 
+.weather-card{
+    background: #3485c0;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: inline-block;
+}
+.error{
+    color: red;
+}
